@@ -1,0 +1,91 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: linear-gradient(135deg, #f2f2f2, #e0e0e0);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* พื้นที่วางกล่อง */
+
+#layer {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    border: 3px solid #333;
+    border-radius: 10px;
+    background-color: #fafafa;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+
+/* กล่องแต่ละอัน */
+
+.square {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #333;
+    border-radius: 6px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.square:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.4);
+}
+
+.blue {
+    background-color: rgb(186, 238, 242);
+}
+
+.yellow {
+    background-color: rgb(239, 233, 153);
+}
+
+.purple {
+    background-color: rgb(204, 176, 226);
+}
+
+
+/* ปุ่มและข้อความ */
+
+button {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+#timerClock {
+    font-size: 14px;
+    color: #222;
+    background: #f0f0f0;
+    padding: 5px 10px;
+    border-radius: 5px;
+    box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.2);
+}
+
+#clock {
+    display: inline-block;
+    font-weight: bold;
+    color: #c2185b;
+    margin-left: 8px;
+}
